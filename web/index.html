@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vimitsu v0.1.0</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+
+<body>
+  <main class="shell">
+    <article class="card browser-card">
+      <div class="browser-card-head">
+        <div>
+          <p class="eyebrow browser-label">Vimitsu 是一個把任意檔案封進偽裝 WAV 的本地工具。</p>
+          <h1>Vimitsu 0.1.0</h1>
+        </div>
+      </div>
+      <div class="browser-actions">
+        <button type="button" class="ghost" data-action="browse-refresh">重新整理</button>
+      </div>
+      <div class="browser-table-wrap">
+        <table class="browser-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>名稱</th>
+              <th>大小</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="browser-body"></tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <dialog class="modal" id="action-modal">
+    <form method="dialog" class="modal-card" id="action-form">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow modal-label" id="modal-label">ACTION</p>
+          <h2 id="modal-title">操作</h2>
+        </div>
+        <button type="button" class="ghost modal-close" data-action="modal-close">關閉</button>
+      </div>
+      <p class="modal-path" id="modal-path"></p>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </form>
+  </dialog>
+
+  <script>
+    window.__VIMITSU_BOOTSTRAP__ = "__BROWSE_BOOTSTRAP__";
+  </script>
+  <script src="/assets/app.js"></script>
+</body>
+
+</html>
